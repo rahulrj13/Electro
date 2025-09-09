@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    box-sizing: border-box;
+   
+}
+
+@media screen and (max-width: 768px) {
+    .con {
+        width: 100%;
+        text-wrap: nowrap;
+        display: flex;
+        font-size: 12px;
+        justify-content: center;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .mdq {
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        background: #000;
+    }
+
+    .logo {
+        width: auto;
+    }
+
+    .Signup {
+        display: none;
+    }
+
+    .ser {
+        display: block;
+        width: 96%;
+        
+    }
+    .inp{
+        background-color: #000;
+        padding: 8px;
+        width: 100%;
+    }
+    .hidden{
+        display: block;
+        
+    }
+   
+   .laptop-container{
+    display: none;
+   }
+   .crd{
+    width: 100%;
+   }
+    .mb{
+        display: flex; flex-direction: column;
+    }
+    .gayab{
+        display: none;
+    }
+    .res{
+        display: block;
+    }
+    .lpt{
+        display: none;
+    }
+    .crd{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+.Cart {
+  text-decoration: none !important;
+}
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  img {
+    mix-blend-mode: multiply;
+  }
+    
